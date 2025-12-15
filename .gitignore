@@ -1,0 +1,11 @@
+﻿__pycache__/
+*.pyc
+*.pyo
+output/
+images/
+*.egg-info/
+dist/
+build/
+.env
+walkthrough.md
+setup_git_history.ps1
