@@ -1,4 +1,4 @@
-# Hybrid Adaptive WiFi Load Optimizer
+# Adaptive WiFi Load Balancer
 
 ## What is this?
 
